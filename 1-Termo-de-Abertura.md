@@ -20,6 +20,13 @@ Baixa abrangência. Falhas na rede. Cadastro de produtos e serviços não satisf
 
 ## Resumo do cronograma de macros
 
+|Vol.|Formação acadêmica           |Experiência c/ Latex| Expeiência c/ Markdown|
+|:-:|:----------------------------:|:------------------:|:--------------------:|
+|1  |Ciência da Computação         |ShareLatex          | Readme/Github|
+|2  |Engenharia da Computação      |Viu prof. utilizando|-|
+|3  |Engenheiro elétrico (mestrando)|Utiliza para tudo  |-|
+
+
 Fases|Duração|Data
 Termo de Abertura|7 dias|23/04/18
 Plano de gerenciamento de projetos|7 dias|30/04/18
