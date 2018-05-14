@@ -58,6 +58,7 @@ Os decisões serão tomadas em reunião com um grupo de trabalho, e as mesmas se
 
 Fica assim autorizado o início do projeto, conforme os termos expostos.
 
+
 ____________________________________
 Karin Komati
 Patrocinadora do Projeto
