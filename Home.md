@@ -1,7 +1,5 @@
 Welcome to the 4Eat-GPS-2018-1 wiki!
 
-1-
-2-
-3-
-4-
-5-
+[1 - Termo de Abertura](https://github.com/edsonboldrini/4Eat-GPS-2018-1/wiki/1-Termo-de-Abertura)
+[2 - Plano de Gerenciamento do Projeto](https://github.com/edsonboldrini/4Eat-GPS-2018-1/wiki/2-Plano-de-gerenciamento-do-Projeto)
+[3 - Plano de Gerenciamento de Comunicações](https://github.com/edsonboldrini/4Eat-GPS-2018-1/wiki/3--Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es)
