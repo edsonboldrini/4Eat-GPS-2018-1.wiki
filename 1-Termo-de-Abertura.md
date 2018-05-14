@@ -20,7 +20,8 @@ Baixa abrangência. Falhas na rede. Cadastro de produtos e serviços não satisf
 
 ## Resumo do cronograma de macros
 
-|Vol.|Formação acadêmica           |Experiência c/ Latex|
+|Vol.|Formação acadêmica           |Experiência c/ Latex| Expeiência c/ Markdown|
+|:-:|:----------------------------:|:------------------:|:--------------------:|
 
 
 |Fases|Duração|Data|
