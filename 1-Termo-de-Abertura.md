@@ -25,6 +25,7 @@ Baixa abrangência. Falhas na rede. Cadastro de produtos e serviços não satisf
 
 
 |Fases|Duração|Data|
+|:-:|:----------------------------:|:------------------:|
 |Termo de Abertura|7 dias|23/04/18|
 |Plano de gerenciamento de projetos|7 dias|30/04/18|
 |Plano de gerenciamento das comunicações|14 dias|07/05/18|
