@@ -20,16 +20,16 @@ Baixa abrangência. Falhas na rede. Cadastro de produtos e serviços não satisf
 
 ## Resumo do cronograma de macros
 
-|Fases|Duração|Data|
-|Termo de Abertura|7 dias|23/04/18|
-|Plano de gerenciamento de projetos|7 dias|30/04/18|
-|Plano de gerenciamento das comunicações|14 dias|07/05/18|
-|Plano de gerenciamento de RH|14 dias|14/05/18|
-|Plano de gerenciamento de Escopo Plano de gerenciamento de Requisitos|21 dias|28/05/18|
-|Plano de gerenciamento de cronograma|14 dias|05/06/18|
-|Plano de gerenciamento de custos|14 dias|11/06/18|
-|Plano de gerenciamento de qualidade|7 dias|18/06/18|
-|Plano de gerenciamento de riscos|7 dias|25/06/18|
+Fases|Duração|Data|
+Termo de Abertura|7 dias|23/04/18|
+Plano de gerenciamento de projetos|7 dias|30/04/18|
+Plano de gerenciamento das comunicações|14 dias|07/05/18|
+Plano de gerenciamento de RH|14 dias|14/05/18|
+Plano de gerenciamento de Escopo Plano de gerenciamento de Requisitos|21 dias|28/05/18|
+Plano de gerenciamento de cronograma|14 dias|05/06/18|
+Plano de gerenciamento de custos|14 dias|11/06/18|
+Plano de gerenciamento de qualidade|7 dias|18/06/18|
+Plano de gerenciamento de riscos|7 dias|25/06/18|
 
 ## Resumo do orçamento
 
