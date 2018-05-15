@@ -67,12 +67,27 @@ A comunicação formal do projeto será realizada de forma padronizada, para que
 As informações comunicadas devem ser registradas através das ferramentas de comunicação como e-mail, whatsapp e outros meios de comunicação por escrito. Em comunicações verbais como reuniões presenciais ou virtuais, as informações deverão ser registradas em atas de reunião.
 Um plano de gerenciamento de comunicações mais detalhado está localizado em anexo. A matriz abaixo apresenta as diretrizes relacionadas à comunicação:
 
-
 |Qual informação|Quem deve ser consultado/informado|Onde serão armazenadas|
 |:-:|:----------------------------:|:------------------:|
 |Incidente ou situação que resulte em atraso na entrega|Gerente de Projeto|Em qualquer meio de comunicação escrito (e-mail, whatsapp, etc) ou no documento de relatório de ocorrências.|
 |Necessidade de reunião|Gerente de Projeto|Em qualquer meio de comunicação escrito (e-mail, whatsapp, etc).|
 |Dúvidas relacionadas à tarefa|Toda a equipe do projeto|Em qualquer meio de comunicação escrito (e-mail, whatsapp, etc).|
 |Dúvidas ou notificações de problemas como bugs, lentidão e outros|Toda a equipe do projeto|Em e-mails através de envio de Relatório de Erros (Bug Reports)|
+
+## 7 Gestão de mudança de Escopo
+
+Para realizar qualquer mudança, o solicitante deve preencher e enviar um formulário de solicitação de mudança para o e-mail do Gerente de Projeto, com o assunto “Projeto 4 Eat - Solicitação de Mudança”. O formulário se encontra em anexo e, após preenchido e enviado, o mesmo será mantido em um Log de Mudanças. No Log de Mudanças, haverão todas as mudanças e seus respectivos status atualizados, mesmo se ela for rejeitada.
+
+8 Aprovações
+
+|Participante|Assinatura|Data|
+|:-:|:----------------------------:|:------------------:|
+|Patrocinador do Projeto|||
+|Gerente do Projeto|||
+
+
+
+
+
 
 
