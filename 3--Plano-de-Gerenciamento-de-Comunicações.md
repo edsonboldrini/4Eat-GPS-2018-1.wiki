@@ -32,13 +32,9 @@ Foram escolhidas somente ferramentas que todos os membros da equipe tem acesso e
 |Logo|Ferramenta|Propósito|
 |:-:|:-:|:-:|
 ||Github|Disponibilização dos artefatos do projeto (Wiki) e controle de versão.|
-
 ||Gmail|Comunicação com o cliente e comunicação formal entre a equipe.|
-
 ||Google Drive|Compartilhamento de arquivos e armazenamento de artefatos.|
-
 ||Hangouts|Reuniões remotas em equipe, vídeo chamadas|
-
 ||Whatsapp|Comunicação informal entre os membros da equipe|
 
 ## 4. Diretrizes e procedimentos usados para comunicar
