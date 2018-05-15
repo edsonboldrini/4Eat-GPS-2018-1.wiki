@@ -40,4 +40,39 @@ O sistema desenvolvido pelo projeto 4Eat possuirá as mesmas funcionalidades do 
   * Sistema de moedas (ou créditos) próprios do sistema, fornecendo uma espécie de saldo, em que o usuário pode comprar créditos para si ou presentear alguém;
   * Recomendação de outros produtos, baseado no histórico de compra de outros clientes.
 
+## 2.1 EAP (ou WBS) do projeto
+
+Baseado nas funcionalidades que serão desenvolvidas no projeto, foi elaborado uma Estrutura Analítica do Projeto, a fim de guiar a equipe do projeto quanto às atividades que serão realizadas durante o projeto. A imagem abaixo apresenta uma visão em alto nível da EAP do projeto. A imagem “EAP_4Eat.jpg”, localizada na pasta “Imagens”, apresenta a EAP do projeto.
+
+## 3 Cronograma de Execução do Projeto
+
+A imagem abaixo apresenta o gráfico de Gantt elaborado com base no escopo do projeto.
+
+## 4 Como será medido o Progresso do Projeto
+
+O projeto será medido utilizando o sistema Aevo Project e será medido através de indicadores de progresso, como por exemplo, o percentual executado.
+Para manter o status do andamento do projeto atualizado, sempre que uma tarefa for iniciada, o seu início será registrado no sistema e, quando a tarefa estiver finalizada, tal informação será registrada no sistema juntamente com a data e a hora.
+Para comunicar o status do projeto, será realizado uma entrega semanal do relatório atual do status do projeto.
+
+## 5 Gestão de Riscos e Problemas
+
+Durante a execução do projeto, alguns riscos estarão presentes. A lista abaixo apresenta os riscos mais relevantes ao projeto:
+* Programadores abandonarem o projeto durante a execução;
+* Falta de confiança no software do 4 Eat por parte de restaurantes e clientes;
+* Clientes confortáveis em utilizar o iFood e não se interessarem em experimentar o 4 Eat.
+
+## 6 Gestão da Comunicação
+
+A comunicação formal do projeto será realizada de forma padronizada, para que toda a equipe fique a par de todas as informações e para garantir que determinadas informações cheguem aos seus respectivos interessados.
+As informações comunicadas devem ser registradas através das ferramentas de comunicação como e-mail, whatsapp e outros meios de comunicação por escrito. Em comunicações verbais como reuniões presenciais ou virtuais, as informações deverão ser registradas em atas de reunião.
+Um plano de gerenciamento de comunicações mais detalhado está localizado em anexo. A matriz abaixo apresenta as diretrizes relacionadas à comunicação:
+
+
+|Qual informação|Quem deve ser consultado/informado|Onde serão armazenadas|
+|:-:|:----------------------------:|:------------------:|
+|Incidente ou situação que resulte em atraso na entrega|Gerente de Projeto|Em qualquer meio de comunicação escrito (e-mail, whatsapp, etc) ou no documento de relatório de ocorrências.|
+|Necessidade de reunião|Gerente de Projeto|Em qualquer meio de comunicação escrito (e-mail, whatsapp, etc).|
+|Dúvidas relacionadas à tarefa|Toda a equipe do projeto|Em qualquer meio de comunicação escrito (e-mail, whatsapp, etc).|
+|Dúvidas ou notificações de problemas como bugs, lentidão e outros|Toda a equipe do projeto|Em e-mails através de envio de Relatório de Erros (Bug Reports)|
+
 
