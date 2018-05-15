@@ -20,24 +20,24 @@ O sistema desenvolvido pelo projeto 4Eat possuirá as mesmas funcionalidades do 
   * Sistema de login;
   * Layouts base (padrões de interfaces gráficas; padrões de fontes, estilos e cores; etc).
 * Cadastro do restaurante, que inclui:
- * Dados gerais de identificação;
- * Localização;
- * Horário de funcionamento;
- * Formas de pagamento;
- * Cardápio.
+  * Dados gerais de identificação;
+  * Localização;
+  * Horário de funcionamento;
+  * Formas de pagamento;
+  * Cardápio.
 * Cadastro dos clientes, que inclui:
- * Dados gerais de identificação;
- * Localização;
- * Dados do cartão que não serão persistidos no sistema, ou seja, será utilizado somente no momento da compra e não será salvo no sistema.
- * Pedido de comida e seu pagamento;
- * Sistema de pontuação e avaliações;
- * Sistema de Promoções;
+  * Dados gerais de identificação;
+  * Localização;
+  * Dados do cartão que não serão persistidos no sistema, ou seja, será utilizado somente no momento da compra e não será salvo no sistema.
+  * Pedido de comida e seu pagamento;
+  * Sistema de pontuação e avaliações;
+  * Sistema de Promoções;
 * Facilidade de:
- * Pesquisa de restaurantes;
- * Itens de cardápio;
- * Custo médio de uma refeição;
- * Tempo médio de entrega.
- * Sistema de moedas (ou créditos) próprios do sistema, fornecendo uma espécie de saldo, em que o usuário pode comprar créditos para si ou presentear alguém;
- * Recomendação de outros produtos, baseado no histórico de compra de outros clientes.
+  * Pesquisa de restaurantes;
+  * Itens de cardápio;
+  * Custo médio de uma refeição;
+  * Tempo médio de entrega.
+  * Sistema de moedas (ou créditos) próprios do sistema, fornecendo uma espécie de saldo, em que o usuário pode comprar créditos para si ou presentear alguém;
+  * Recomendação de outros produtos, baseado no histórico de compra de outros clientes.
 
 
