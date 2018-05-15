@@ -13,12 +13,12 @@ O objetivo deste tópico é apresentar de forma sucinta a declaração do escopo
 
 O sistema desenvolvido pelo projeto 4Eat possuirá as mesmas funcionalidades do sistema iFood (itens de 2 à 7 na lista abaixo), porém também possuirá outras funcionalidades que serão um diferencial (o item 1 e os itens de 7 em diante na lista abaixo). As funcionalidades que estarão presentes no sistema são:
 * Estrutura base do sistema, que inclui:
- * Definição do servidor, linguagem e framework utilizados;
- * Arquitetura de Software;
- * Arquitetura de Sistema;
- * Implementação da estrutura base da arquitetura de sistema, incluindo aplicativo mobile com menus (sem navegação ou sem páginas implementadas) e página inicial;
- * Sistema de login;
- * Layouts base (padrões de interfaces gráficas; padrões de fontes, estilos e cores; etc).
+  * Definição do servidor, linguagem e framework utilizados;
+  * Arquitetura de Software;
+  * Arquitetura de Sistema;
+  * Implementação da estrutura base da arquitetura de sistema, incluindo aplicativo mobile com menus (sem navegação ou sem páginas implementadas) e página inicial;
+  * Sistema de login;
+  * Layouts base (padrões de interfaces gráficas; padrões de fontes, estilos e cores; etc).
 * Cadastro do restaurante, que inclui:
  * Dados gerais de identificação;
  * Localização;
