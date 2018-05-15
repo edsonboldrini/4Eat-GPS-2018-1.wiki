@@ -78,7 +78,7 @@ Um plano de gerenciamento de comunicações mais detalhado está localizado em a
 
 Para realizar qualquer mudança, o solicitante deve preencher e enviar um formulário de solicitação de mudança para o e-mail do Gerente de Projeto, com o assunto “Projeto 4 Eat - Solicitação de Mudança”. O formulário se encontra em anexo e, após preenchido e enviado, o mesmo será mantido em um Log de Mudanças. No Log de Mudanças, haverão todas as mudanças e seus respectivos status atualizados, mesmo se ela for rejeitada.
 
-8 Aprovações
+## 8 Aprovações
 
 |Participante|Assinatura|Data|
 |:-:|:----------------------------:|:------------------:|
