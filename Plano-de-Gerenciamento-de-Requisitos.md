@@ -6,6 +6,8 @@ Tem como objetivo documentar como os requisitos serão analisados, documentados 
 
 ## 2. Gerenciamento dos requisitos
 ### 2.1 Processos de requisitos
+Identificar, definir e documentar as necessidades das partes interessadas para alcançar os objetivos do projeto.
+
 ### 2.2 Documentos padronizados de requisitos
 |Documento|Descrição|Template|
 |:-:|:-:|:-:|
@@ -15,7 +17,11 @@ Tem como objetivo documentar como os requisitos serão analisados, documentados 
 ### 2.3	Responsabilidades dos requisitos da Equipe do Projeto
 |Membro da Equipe|Responsabilidades|
 |:-:|:-:|
-|||
+|Danilo de Oliveira||
+|Edson Boldrini||
+|Felipe Negrelli||
+|Wagner Dias||
+|Yago Henrique||
 
 ### 2.4	Ferramentas para gerenciar os requisitos
 |Ferramenta|Descrição da aplicação|Quando aplicar|Responsável|
