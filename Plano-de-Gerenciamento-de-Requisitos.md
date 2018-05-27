@@ -1,1 +1,46 @@
 # Plano de Gerenciamento de Requisitos
+
+## 1. Objetivo do Plano de gerenciamento dos requisitos
+O Plano de gerenciamento dos requisitos é desenvolvido e aprovado durante a fase de planejamento do projeto e é um plano auxiliar do Plano de Gerenciamento de Projetos.
+Tem como objetivo documentar como os requisitos serão analisados, documentados e gerenciados do início ao fim do projeto.
+
+## 2. Gerenciamento dos requisitos
+### 2.1 Processos de requisitos
+### 2.2 Documentos padronizados de requisitos
+|Documento|Descrição|Template|
+|:-:|:-:|:-:|
+|Plano de gerenciamento dos requisitos|O Plano de Gerenciamento dos requisitos tem como objetivo documentar como os requisitos serão analisados, documentados e gerenciados do início ao fim do projeto.|Plano de gerenciamento dos requisitos.docx|
+|Matriz de rastreabilidade dos requisitos|A Matriz de Rastreabilidade dos Requisitos é uma tabela que liga os requisitos às suas origens e os rastreia durante todo o ciclo de vida do projeto.
+A utilização de uma matriz de rastreabilidade ajuda a garantir que cada requisito adiciona valor de negócio através da sua ligação aos objetivos de negócio e aos objetivos do projeto.
+|Matriz de Rastreabilidade dos Requisitos.xlsx|
+
+### 2.3	Responsabilidades dos requisitos da Equipe do Projeto
+|Membro da Equipe|Responsabilidades|
+|:-:|:-:|
+|||
+
+### 2.4	Ferramentas para gerenciar os requisitos
+|Ferramenta|Descrição da aplicação|Quando aplicar|Responsável|
+|:-:|:-:|:-:|:-:|
+|Grupos de discussão|Serão usados para identificar e detalhar os requisitos do produto ou serviço a serem entregues pelo projeto.|Nos levantamentos iniciais.|Gerente do Projeto|
+|Protótipo|Será feito um protótipo para avaliação e crítica do cliente.|No início do projeto.|Gerente do Projeto|
+
+## 3. Processo de gerenciamento de configuração
+
+## 4. Processo de priorização dos requisitos
+[Descreva os critérios a serem usados para priorizar os requisitos]
+
+## 5. Processo de coleta dos requisitos
+[Descreva como os requisitos serão determinados e documentados considerando os critérios de priorização descrito acima. ]
+
+
+## 6. Processo de rastreabilidade dos requisitos
+[Descreva como os atributos dos requisitos serão captados na matriz de rastreabilidade e a que outros documentos de requisitos do projeto estarão ligados. ]
+
+
+## 7. Métricas dos produtos
+
+|Participante|Assinatura|Data|
+|:-:|:-:|:-:|
+|Patrocinador do Projeto|||
+|Gerente do Projeto|||
