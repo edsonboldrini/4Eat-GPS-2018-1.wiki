@@ -44,7 +44,7 @@ O sistema desenvolvido pelo projeto 4Eat possuirá as mesmas funcionalidades do 
 
 Baseado nas funcionalidades que serão desenvolvidas no projeto, foi elaborado uma Estrutura Analítica do Projeto, a fim de guiar a equipe do projeto quanto às atividades que serão realizadas durante o projeto. A imagem abaixo apresenta uma visão em alto nível da EAP do projeto. A imagem “EAP_4Eat.jpg”, localizada na pasta “Imagens”, apresenta a EAP do projeto.
 
-![EAP do projeto 4 Eat](4Eat-GPS-2018-1/Imagens/EAP_4Eat.jpg)
+![EAP do projeto 4 Eat](https://raw.githubusercontent.com/edsonboldrini/4Eat-GPS-2018-1/master/Imagens/EAP_4Eat.jpg)
 
 ## 3 Cronograma de Execução do Projeto
 
