@@ -10,9 +10,7 @@ Tem como objetivo documentar como os requisitos serão analisados, documentados 
 |Documento|Descrição|Template|
 |:-:|:-:|:-:|
 |Plano de gerenciamento dos requisitos|O Plano de Gerenciamento dos requisitos tem como objetivo documentar como os requisitos serão analisados, documentados e gerenciados do início ao fim do projeto.|Plano de gerenciamento dos requisitos.docx|
-|Matriz de rastreabilidade dos requisitos|A Matriz de Rastreabilidade dos Requisitos é uma tabela que liga os requisitos às suas origens e os rastreia durante todo o ciclo de vida do projeto.
-A utilização de uma matriz de rastreabilidade ajuda a garantir que cada requisito adiciona valor de negócio através da sua ligação aos objetivos de negócio e aos objetivos do projeto.
-|Matriz de Rastreabilidade dos Requisitos.xlsx|
+|Matriz de rastreabilidade dos requisitos|A Matriz de Rastreabilidade dos Requisitos é uma tabela que liga os requisitos às suas origens e os rastreia durante todo o ciclo de vida do projeto. A utilização de uma matriz de rastreabilidade ajuda a garantir que cada requisito adiciona valor de negócio através da sua ligação aos objetivos de negócio e aos objetivos do projeto.|Matriz de Rastreabilidade dos Requisitos.xlsx|
 
 ### 2.3	Responsabilidades dos requisitos da Equipe do Projeto
 |Membro da Equipe|Responsabilidades|
