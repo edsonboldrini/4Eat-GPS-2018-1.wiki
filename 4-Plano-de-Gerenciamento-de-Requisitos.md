@@ -1,4 +1,4 @@
-# 4 Plano de Gerenciamento de Requisitos
+# Plano de Gerenciamento de Requisitos
 
 ## 1. Objetivo do Plano de gerenciamento dos requisitos
 O Plano de gerenciamento dos requisitos é desenvolvido e aprovado durante a fase de planejamento do projeto e é um plano auxiliar do Plano de Gerenciamento de Projetos.
