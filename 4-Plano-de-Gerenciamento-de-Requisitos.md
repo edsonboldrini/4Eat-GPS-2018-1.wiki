@@ -41,7 +41,7 @@ Os critérios são:
 * Dificuldade.
 
 ## 5. Processo de coleta dos requisitos
-
+Os requisitos serão determinados e documentados somente os que tiverem significado na funcionalidade do projeto, a ordem como forem documentos será de acordo com a priorização no inicio do projeto. Caso seja necessário adicionar requisitos novos após solicitações de mudança, os mesmos serão adicionados no final da lista porém classificados de acordo com sua urgência e importância.
 
 ## 6. Processo de rastreabilidade dos requisitos
 
