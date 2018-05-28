@@ -21,3 +21,23 @@ Processo de subdivisão das entregas e do trabalho do projeto em componentes men
 Processo de formalização da aceitação das entregas do projeto.
 5. Controlar o Escopo:  
 Processo de monitoramento do progresso do escopo do projeto e gerenciamento das mudanças feitas no escopo.
+
+
+### Priorização das mudanças de escopo e respostas
+
+Mudanças de prioridade deverão ser caracterizadas por pelo menos um dos seguintes itens de enquadramento, de acordo com prioridade:
+
+* Prioridade 0 (zero):
+  * Impacto alto;
+  * Risco alto e impacto médio;
+  * Urgente e impacto médio.
+* Prioridade 1 (um):
+  * Impacto médio;
+  * Risco alto e impacto baixo;
+  * Urgente e impacto baixo.
+* Prioridade 2 (dois):
+  * Impacto baixo.
+* Prioridade 3 (três):
+  * Sem impacto significativo no projeto.
+
+O enquadramento das prioridades deverá ser acordado e alinhado com a patrocinadora do projeto a cada ciclo de trabalho. Itens urgentes fora do período previsto não serão aceitos, a única exceção sendo caso o objetivo a ser atingido durante o período não seja mais relevante.
