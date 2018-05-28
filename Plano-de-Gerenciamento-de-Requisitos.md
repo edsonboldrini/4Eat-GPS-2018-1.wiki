@@ -1,4 +1,4 @@
-# Plano de Gerenciamento de Requisitos
+# 4 Plano de Gerenciamento de Requisitos
 
 ## 1. Objetivo do Plano de gerenciamento dos requisitos
 O Plano de gerenciamento dos requisitos é desenvolvido e aprovado durante a fase de planejamento do projeto e é um plano auxiliar do Plano de Gerenciamento de Projetos.
@@ -30,16 +30,20 @@ Identificar, definir e documentar as necessidades das partes interessadas para a
 |Protótipo|Será feito um protótipo para avaliação e crítica do cliente.|No início do projeto.|Gerente do Projeto|
 
 ## 3. Processo de gerenciamento de configuração
+Ao solicitarem mudanças no projeto, primeiramente será identificado quais partes interessadas são afetadas pela mudança através de reuniões, com a aprovação da mudança, identificar os requisitos afetados e através da matriz de rastreabilidade promover as mudanças. Caso seja necessário, deverá ser feito uma análise para alterar o gerenciamento de escopo e o gerenciamento de tempo do projeto.
 
 ## 4. Processo de priorização dos requisitos
-[Descreva os critérios a serem usados para priorizar os requisitos]
+Os critérios são:
+* Impacto no projeto.
+* Pronto para utilização.
+* Áreas afetadas.
+* Tempo de esforço.
+* Dificuldade.
 
 ## 5. Processo de coleta dos requisitos
-[Descreva como os requisitos serão determinados e documentados considerando os critérios de priorização descrito acima. ]
 
 
 ## 6. Processo de rastreabilidade dos requisitos
-[Descreva como os atributos dos requisitos serão captados na matriz de rastreabilidade e a que outros documentos de requisitos do projeto estarão ligados. ]
 
 
 ## 7. Métricas dos produtos
